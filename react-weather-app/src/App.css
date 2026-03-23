@@ -1,0 +1,36 @@
+.App {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #0062e3 0%, #33a1fd 100%);
+  color: #1f2937;
+  padding: 40px 0;
+}
+
+.weather-result img {
+  height: 80px;
+  width: 80px;
+}
+
+.weather-result h2 {
+  font-size: 2.5rem;
+  margin-bottom: 0;
+}
+
+.weather-result h3 {
+  margin: 1rem 0 0.5rem;
+}
+
+.weather-result p,
+.weather-result .row > div > .p-2 {
+  margin-bottom: 0.4rem;
+}
+
+.notes,
+.alert-danger {
+  margin-top: 1rem;
+}
+
+@media (max-width: 768px) {
+  .App {
+    padding: 20px 0;
+  }
+}
